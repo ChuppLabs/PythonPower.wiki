@@ -1,1 +1,13 @@
-Welcome to the Learning Python!
+# Welcome to the Learning Python!
+
+Lessons and projects for learning python v3.4
+
+Lesson Structure
+
+1. Environment setup  
+1.1 Mac OS X
+1.2 The Basics
+2. Learning the Ingredients  
+2.1 Built-in types and variables  
+2.2 Strings  
+2.3   
