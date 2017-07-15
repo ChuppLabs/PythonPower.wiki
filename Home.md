@@ -6,8 +6,11 @@ Lesson Structure
 
 1. Environment setup  
 1.1 Mac OS X
-1.2 The Basics
+1.2 The Basics  
+1.3 Git
 2. Learning the Ingredients  
 2.1 Built-in types and variables  
 2.2 Strings  
-2.3   
+2.3 Functions  
+2.4 Conditions  
+2.5 Collections  
