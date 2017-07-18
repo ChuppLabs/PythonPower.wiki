@@ -1,6 +1,4 @@
-# Setup - Mac OS X
 ## Getting your environment setup
-
 ### Verify Python 2.7 is installed
 
    Open Terminal  
