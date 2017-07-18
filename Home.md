@@ -5,8 +5,8 @@ Lessons and projects for learning python v3.4
 Lesson Structure
 
 1. Getting started  
-1.1 [[Mac OS X|Setup Mac OS X]]  
-1.2 The Basics  
+1.1 [[Mac OS X|Setup---Mac-OS-X]]  
+1.2 [[The Basics|The-Basics]]  
 1.3 Git
 2. Learning the Ingredients  
 2.1 Built-in types and variables  
