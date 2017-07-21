@@ -11,7 +11,7 @@ Lessons and projects for learning python v2.7
 2. Learning the Ingredients  
 2.1 Built-in types and variables  
 2.2 Strings  
-2.3 Functions  
+2.3 [[Functions|Functions]]  
 2.4 Conditions  
 2.5 Collections  
 
