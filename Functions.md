@@ -1,8 +1,7 @@
 ## Functions
 
-Functions are similar to variables in that you can assign a name to a piece of code  
-When invoked, they are evaluated
-They can have zero to many inputs, and an optional output  
+Functions are special blocks of code that can take input and give output  
+
 There are two important concepts to remember about functions:
    * How to define them
    * How to call/invoke them
@@ -21,18 +20,34 @@ input_squared = square(input)
 print input_squared
 ```
 
+When invoked, they are evaluated to expressions  
+They can have zero to many inputs, and an optional output  
+
 In python, indentation is very important  
-Other languages, like C/C++ or Java use curly braces '{}' to denote when functions start and end  
+A function definition lasts as long as you keep the line indented  
+Other languages, like C/C++ or Java, use curly braces '{}' to denote when functions start and end  
 ```java
 int square(int x) {
     return x * x;
 }
 ```
 
-In python, the function definition lasts as long as you keep the line indented  
+Functions can have multiple parameters. 
+```python
+def multiply(x, y):
+    z = x * y
+    return z
 
-Functions can return a different type than their arguments
+print multiply(3, 5) # Prints 15
+```
+
+Functions can be invoked inside other functions  
+They can also have expressions as arguments
 
 ```python
-def number_to_string(in):
-    return '%s' % in
+def square(x):
+    return multiply(x, x)
+
+print square(multiply(2, 3)) # Prints 36
+```
+
