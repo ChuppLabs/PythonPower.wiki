@@ -15,6 +15,11 @@ Lessons and projects for learning python v2.7
 2.4 Conditions  
 2.5 Collections  
 
+## Projects
+1. Pythagorean theory
+2. Kinematic equations
+3. Sequences and series
+
 ## References
 
    [Google's Python Course](https://developers.google.com/edu/python/)  
