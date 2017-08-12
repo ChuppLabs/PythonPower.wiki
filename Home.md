@@ -19,6 +19,8 @@ Lessons and projects for learning python v2.7
 1. Pythagorean theory
 2. Kinematic equations
 3. Sequences and series
+4. Linear regressions
+
 
 ## References
 
