@@ -23,6 +23,8 @@ Lessons and projects for learning python, with a focus in math and physics
 Smaller steps designed to verify content learned from the lessons
 
 1. Pythagorean theory (Lesson 2.3)
+1. Prime numbers
+1. Prime factors
 1. (Recursive functions)
 1. (Functions as parameters)
 1. Odd man out (Filtering a sequence)
