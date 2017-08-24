@@ -2,21 +2,25 @@
 
 Lessons and projects for learning python, with a focus in math and physics
 
-## Lesson Structure
+## Getting started
 
-1. Getting started  
-1.1 [[Mac OS X|Setup---Mac-OS-X]]  
-1.2 [[The Basics|The-Basics]]  
-1.3 [[Git|Introduction-to-Git]]
-2. Learning the Ingredients  
-2.1 Built-in types and variables  
-2.2 Strings  
-2.3 [[Functions|Functions]]  
-2.4 Conditions  
-2.5 Collections - Lists  
-2.6 Collections - Dictionaries  
-2.7 Loops  
-2.8 Input  
+1. [[Setup on OS X|Setup---Mac-OS-X]]
+1. [[The Basics|The-Basics]]
+1. [[Git|Introduction-to-Git]]
+
+## Lessons
+
+1. Learning the Ingredients
+2. Built-in types and variables
+3. Strings
+4. [[Functions|Functions]]
+5. Conditions
+6. Collections - Lists
+7. Collections - Dictionaries
+8. Loops
+9. Input
+10. Tuples
+11. Classes
 
 ## Checkpoints
 
@@ -42,16 +46,13 @@ Large steps working towards building a physics engine
 1.3 acceleration to velocity  
 1.4 velocity to acceleration  
 1.5 putting it all together  
+2. Dropping the ball (1D motion)  
+2.1 Moving with a constant speed
+1. 2D motion  
 1. (Sequences)
 1. (Series)
 1. (Transformation)
 1. (Linear regressions)
-1. 
-1. 
-1. 
-1. 
-1. 
-1. 
 
 
 ## References
