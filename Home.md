@@ -8,33 +8,43 @@ Lessons and projects for learning python, with a focus in math and physics
 1. [[The Basics|The-Basics]]
 1. [[Git|Introduction-to-Git]]
 
-## Lessons
+## Learning the Ingredients
 
-1. Learning the Ingredients
-2. Built-in types and variables
-3. Strings
-4. [[Functions|Functions]]
-5. Conditions
-6. Collections - Lists
-7. Collections - Dictionaries
-8. Loops
-9. Input
-10. Tuples
-11. Classes
+1. Built-in types and variables
+1. Strings
+1. [[Functions|Functions]]
+1. Conditions
+1. Collections - Lists
+1. Collections - Dictionaries
+1. Loops
+1. Input
+1. Tuples
+1. Classes
 
 ## Checkpoints
 
 Smaller steps designed to verify content learned from the lessons
 
-1. Pythagorean theory (Lesson 2.3)
-1. Prime numbers
-1. Prime factors
-1. (Recursive functions)
-1. (Functions as parameters)
-1. Odd man out (Filtering a sequence)
-1. (Transforming a sequence)
-1. That about sums it up (Reducing a sequence)
-1. Hashing it out (Hashing functions) [Ref 1](http://pythoncentral.io/hashing-strings-with-python/) [Ref 2](http://interactivepython.org/runestone/static/pythonds/SortSearch/Hashing.html)
+#### Pythagorean theory
+Requires lesson on [[Functions|Functions]]
+
+#### Prime numbers
+
+#### Prime factors
+
+#### (Recursive functions)
+
+#### (Functions as parameters)
+
+#### Odd man out (Filtering a sequence)
+
+#### (Transforming a sequence)
+
+#### That about sums it up (Reducing a sequence)
+
+#### Hashing it out (Hashing functions)
+[Ref 1](http://pythoncentral.io/hashing-strings-with-python/) 
+[Ref 2](http://interactivepython.org/runestone/static/pythonds/SortSearch/Hashing.html)
 
 ## Projects
 
