@@ -57,15 +57,16 @@ Large steps working towards building a physics engine
 1.4 velocity to acceleration  
 1.5 putting it all together  
 2. Dropping the ball (1D motion)  
-2.1 Moving with a constant speed
+2.1 Defining our subject  
+2.2 Moving with a constant speed
 1. 2D motion  
 1. (Sequences)
 1. (Series)
 1. (Transformation)
 1. (Linear regressions)
 
-
-## References
+***
+### References
 
    [Google's Python Course](https://developers.google.com/edu/python/)  
    [anandology's Python Practice Book](http://anandology.com/python-practice-book/index.html)  
