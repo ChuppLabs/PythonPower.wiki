@@ -14,6 +14,7 @@ Lessons and projects for learning python, with a focus in math and physics
 1. Strings
 1. [[Functions|Functions]]
 1. Conditions
+1. Advanced functions
 1. Collections - Lists
 1. Collections - Dictionaries
 1. Loops
@@ -59,6 +60,7 @@ Large steps working towards building a physics engine
 2. Dropping the ball (1D motion)  
 2.1 Defining our subject  
 2.2 Moving with a constant speed
+2.3 Bouncing
 1. 2D motion  
 1. (Sequences)
 1. (Series)
