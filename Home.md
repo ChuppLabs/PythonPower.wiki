@@ -62,9 +62,9 @@ Large steps working towards building a physics engine
 2.2 Moving with a constant speed  
 2.3 Bouncing  
 3. 2D motion  
-3.1 
-3.2 
-3.3 
+3.1   
+3.2   
+3.3   
 1. (Sequences)
 1. (Series)
 1. (Transformation)
