@@ -16,7 +16,7 @@ Lessons and projects for learning python, with a focus in math and physics
 1. [[Conditionals|Conditionals]]
 1. Advanced functions
 1. Input
-1. Collections - Lists
+1. [[Collections - Lists|Collections---Lists]]
 1. Collections - Dictionaries
 1. Loops
 1. Tuples
