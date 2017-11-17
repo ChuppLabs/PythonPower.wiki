@@ -3,9 +3,9 @@
 Lists are a basic data structure in Python. Simply, they are a one-dimensional collection of variables containing 0 to infinite values.
 
 There are a few variations:
-  * [Tuples](#Tuples)
-  * Lists
-  * Sets
+  * [Tuples](#tuples)
+  * [Lists](#lists)
+  * [Sets](#sets)
 
 The items in a list are called *elements*
 
@@ -108,4 +108,6 @@ nums = 1, 2, 3, 4
 print 4 in nums # prints True
 print 8 in nums # prints False
 ```
+
+### Lists
 
