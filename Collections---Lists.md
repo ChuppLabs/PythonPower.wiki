@@ -3,7 +3,7 @@
 Lists are a basic data structure in Python. Simply, they are a one-dimensional collection of variables containing 0 to infinite values.
 
 There are a few variations:
-  * Tuples
+  * [Tuples](#Tuples)
   * Lists
   * Sets
 
