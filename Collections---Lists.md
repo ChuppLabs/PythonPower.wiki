@@ -137,5 +137,15 @@ nums = [1, 2, 3, 4]
 print nums # prints [1, 2, 3, 4]
 
 nums[2] = 5
-print nums # prints [1, 2, *5*, 4]
+print nums # prints [1, 2, 5, 4]
+```
+
+Lists also allow us to add elements using the *append* method  
+Methods are functions that are invoked on objects
+```python
+nums = [1, 2]
+print nums # prints [1, 2]
+
+nums.append(4)
+print nums # prints [1, 2, 4]
 ```
