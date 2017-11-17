@@ -16,12 +16,25 @@ A tuple is the most basic collection. They are defined by writing out values sep
 ```python
 # Tuple with 3 elements
 nums = (1, 2, 3)
+print nums # prints (1, 2, 3)
 
 # Also valid, parentheses are optional
 nums = 1, 2, 3
+print nums # prints (1, 2, 3)
 
 # Tuple with 1 element
 nums = 1,
+print nums # prints (1,)
+```
+
+We can put any sort of type in a collection, even mixing them if we're feeling funky
+
+```python
+# Tuple of strings
+pets = ("dog", "cat", "tiger")
+
+# Tuple with a string, a float, and another tuple
+numbers = ("one", 3.3, (4, "five"))
 ```
 
 In an algebraic sequence, an element is referred to by its *term number*  
@@ -111,3 +124,18 @@ print 8 in nums # prints False
 
 ### Lists
 
+Lists have all the same properties as [Tuples](#tuples), with additional features.
+```python
+# List with 4 elements
+nums = [1, 2, 3, 4]
+print nums # prints [1, 2, 3, 4]
+```
+
+List have an additional feature, we can change the values of a list.
+```python
+nums = [1, 2, 3, 4]
+print nums # prints [1, 2, 3, 4]
+
+nums[2] = 5
+print nums # prints [1, 2, *5*, 4]
+```
