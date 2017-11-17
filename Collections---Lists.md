@@ -11,8 +11,16 @@ The items in a list are called *elements*
 
 ### Tuples
 
-A tuple is the most basic collection. They are defined by writing out values separated by commas
+A tuple is the most basic collection. They are very useful if you want to specify a collection that you don't want modified later.  
+> im·mu·ta·ble  
+adjective  
+unchanging over time or unable to be changed.  
+"an immutable fact"  
+synonyms: fixed, set, rigid, inflexible, permanent, established, carved in stone;
 
+Tuples are *immutable*
+
+They are defined by writing out values separated by commas
 ```python
 # Tuple with 3 elements
 nums = (1, 2, 3)
@@ -148,4 +156,34 @@ print nums # prints [1, 2]
 
 nums.append(4)
 print nums # prints [1, 2, 4]
+```
+
+### Sets
+
+Sets are a type of collection that can only contain unique *elements*
+```python
+nums = set([1, 2, 3, 3])
+print nums # prints set([1, 2, 3])
+
+# Alternative declaration
+nums = {1, 2, 3, 3}
+print nums # prints set([1, 2, 3])
+```
+
+Unlike Tuples and Lists, Sets are not guaranteed to maintain order
+```python
+nums = {3, 5, 1, 8}
+print nums # prints set([8, 1, 3, 5])
+```
+
+You may add elements to a set, but unlike Lists, the method is called 'add'
+```python
+nums = {3, 5, 1, 8}
+print nums # prints set([8, 1, 3, 5])
+
+nums.add(4)
+print nums # prints set([8, 1, 3, 4, 5])
+
+nums.add(10)
+print nums # prints set([1, 3, 4, 5, 8, 10])
 ```
