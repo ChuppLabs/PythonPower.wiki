@@ -13,7 +13,7 @@ Lessons and projects for learning python, with a focus in math and physics
 1. Built-in types and variables
 1. Strings
 1. [[Functions|Functions]]
-1. Conditions
+1. [[Conditionals|Conditionals]]
 1. Advanced functions
 1. Input
 1. Collections - Lists
