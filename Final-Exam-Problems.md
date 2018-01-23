@@ -41,3 +41,8 @@ Primary: Shot at 300 m/s from a height of 15m, when acceleration due to gravity 
 Secondary: Shot at 450 m/s from a height of 25m, when acceleration due to gravity is 4.5 m/s^2?
 
 ### Problem 5
+Sorting algorithms are fun: https://www.facebook.com/TEDEducation/videos/1369636223049580/  
+Use one of the algorithms described in the video to sort a list of strings by length.
+
+Primary: What is the sorted version of `["hello", "hi", "how are you?", "v good", "nice"]`?  
+Secondary: What is the sorted version of `["five", "six", "seven", "eight-teen?", "nope!"]`?
