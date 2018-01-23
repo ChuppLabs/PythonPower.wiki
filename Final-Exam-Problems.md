@@ -2,7 +2,7 @@
 For the final exam, choose *three* of the problems below and write a program that finds the solution.  
 Each problem is graded out of 20 points; 15 points for solving the problem for the first goal, 5 points for making the program flexible enough to solve the secondary goals without changing.
 
-*Any online reference material may be (and is encouraged to be) used, including code written as part of the course.*
+*Any online reference material may be used; using code written as part of the course is encouraged!*
 
 ## Challenges
 
