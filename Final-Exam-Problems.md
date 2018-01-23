@@ -28,7 +28,7 @@ Primary: What are the first 10 **even** numbers in the Fibonacci sequence?
 Secondary: What are the first 20 **odd** numbers in the Fibonacci sequence?
 
 ### Problem 3
-A Pythagorean triplet is a set of three natural numbers, `a < b < c`, for which, `a^2 + b^2 = c^2`  
+A Pythagorean triplet is a set of three natural numbers, `a < b < c`, where, `a^2 + b^2 = c^2`  
 For example, 3^2 + 4^2 = 9 + 16 = 25 = 5^2
 
 Primary: What is the first Pythagorean triplet where `a < 10`?  
@@ -38,6 +38,6 @@ Secondary: What is the first Pythagorean triplet where `a < 15`?
 A bullet is shot horizontally from a rifle. At what time does it hit the ground? And what is the total displacement from the starting point?
 
 Primary: Shot at 300 m/s from a height of 15m, when acceleration due to gravity is 9.81 m/s^2?  
-Secondary: Shot at 300 m/s from a height of 15m, when acceleration due to gravity is 9.81 m/s^2?
+Secondary: Shot at 450 m/s from a height of 25m, when acceleration due to gravity is 4.5 m/s^2?
 
 ### Problem 5
