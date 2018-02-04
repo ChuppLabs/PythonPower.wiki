@@ -1,6 +1,6 @@
-## Collections - Lists
+## Collections
 
-Lists are a basic data structure in Python. Simply, they are a one-dimensional collection of variables containing 0 to infinite values.
+Collections are a basic data structure in Python. Simply, they are a one-dimensional collection of variables containing 0 to infinite values.
 
 There are a few variations:
   * [Tuples](#tuples)
@@ -187,3 +187,7 @@ print nums # prints set([8, 1, 3, 4, 5])
 nums.add(10)
 print nums # prints set([1, 3, 4, 5, 8, 10])
 ```
+
+### Reference
+
+https://codeburst.io/python-basics-6-lists-and-list-manipulation-a56be62b1f95
